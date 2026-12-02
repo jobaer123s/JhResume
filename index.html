@@ -1,314 +1,307 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-    <title>Jobaer Hossain - Resume</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Jobaer Hossain Portfolio">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
-    <script defer src="https://use.fontawesome.com/releases/v5.15.4/js/all.js"></script>
-    <style>
-        body {
-            font-family: 'Roboto', sans-serif;
-            background-color: #f8fafc;
-        }
-        .full-content{
-            margin: 0 auto;
-            width: 1200px;
-        }
-        .sidebar {
-            background-color: #1E5F74;
-            color: white;
-            height: 100vh;
-            position: fixed;
-            width: 500px;
-            padding: 2rem;
-        }
-        .content-area {
-            margin-left: 502px;
-            padding: 2rem;
-            background-color: white;
-            min-height: 100vh;
-        }
-        .profile-image {
-            width: 150px;
-            height: 150px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 4px solid white;
-        }
-        .skill-meter {
-            height: 8px;
-            background-color: #e0e7ff;
-            border-radius: 4px;
-            margin-top: 4px;
-        }
-        .skill-meter-fill {
-            height: 100%;
-            border-radius: 4px;
-            background-color: white;
-        }
-        .section-title {
-            color: #1E5F74;
-            border-bottom: 2px solid #1E5F74;
-            padding-bottom: 8px;
-            margin-bottom: 1rem;
-        }
-        .experience-item {
-            margin-bottom: 1.5rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid #e2e8f0;
-        }
-        .download-btn {
-            background-color: transparent;
-            border: 2px solid white;
-            color: white;
-            padding: 8px 16px;
-            border-radius: 20px;
-            font-weight: 500;
-            transition: all 0.3s;
-        }
-        .download-btn:hover {
-            background-color: white;
-            color: #1E5F74;
-        }
-        .contact-info {
-            margin-bottom: 1.5rem;
-        }
-        .contact-info p {
-            margin-bottom: 0.5rem;
-            display: flex;
-            align-items: center;
-        }
-        .contact-info i {
-            margin-right: 0.5rem;
-            width: 20px;
-            text-align: center;
-        }
-        .resume-header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 2rem;
-        }
-        .social-icons {
-            display: flex;
-            gap: 1rem;
-        }
-        .social-icons a {
-            color: #1E5F74;
-            font-size: 1.25rem;
-            transition: color 0.3s;
-        }
-        .social-icons a:hover {
-            color: #0f4c75;
-        }
-        @media (max-width: 768px) {
-            .full-content {
-                margin: 0 auto;
-                width: 100%;
-                display: flex;
-                flex-direction: column;
-            }
-            .sidebar {
-                position: static;
-                width: 100%;
-                height: auto;
-                padding: 1.5rem;
-            }
-            .content-area {
-                margin-left: 0;
-                padding: 1.5rem;
-            }
-            .resume-header {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 1rem;
-            }
-            .social-icons {
-                align-self: flex-end;
-            }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jobaer Hossain — Senior Engineer, Team Lead & AI / DevOps Specialist</title>
+  <meta name="description" content="Jobaer Hossain — Senior Software Engineer and team lead with 8+ years in Odoo ERP, Python, SaaS, Kubernetes, Terraform, Ansible and AI solutions for clients in the USA, UAE and worldwide.">
+  <meta name="theme-color" content="#0b1016">
+  <meta property="og:title" content="Jobaer Hossain — Senior Software Engineer">
+  <meta property="og:description" content="Odoo ERP · Python · SaaS · Kubernetes · Terraform · AI. Team lead based in Dhaka, serving clients worldwide.">
+  <meta property="og:type" content="profile">
+  <meta property="og:image" content="assets/images/jh.jpg">
+  <link rel="icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/modern.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Jobaer Hossain","jobTitle":"Senior Software Engineer & Team Lead","knowsAbout":["Odoo","Python","FastAPI","Django","Kubernetes","Terraform","Ansible","SaaS","Artificial Intelligence","Project Management"],
+   "url":"https://jobaer123s.github.io/JhResume/","sameAs":["https://github.com/jobaer123s","https://www.linkedin.com/in/jobaer-hossain-55935017a/"],
+   "address":{"@type":"PostalAddress","addressLocality":"Dhaka","addressCountry":"BD"}}
+  </script>
 </head>
-<body class="full-content flex">
-    <!-- Sidebar -->
-    <div class="sidebar">
-        <div class="flex flex-col items-center mb-8">
-            <img src="assets/images/jh.jpg" alt="Jobaer Hossain" class="profile-image mb-4">
-            <h1 class="text-2xl font-bold">Jobaer Hossain</h1>
-            <h2 class="text-lg">Senior Software Engineer</h2>
-        </div>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
 
-        <!-- Contact Information -->
-        <div class="contact-info">
-            <p><i class="fas fa-envelope"></i> <span style='margin-left:10px'> <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c8a2a7aaa9adbae6a2a0bb88afa5a9a1a4e6aba7a5">jobaer.jhs@gmail.com</a> </span></p>
-            <p><i class="fas fa-phone"></i> <span style='margin-left:10px'> 01624655288 </span></p>
-            <p><i class="fas fa-map-marker-alt"></i> <span style='margin-left:10px'> Khilkhet, Dhaka </span></p>
-        </div>
-
-        <button class="download-btn w-full mb-8" onclick="window.open('assets/images/resume.pdf', '_blank')">
-            <i class="fas fa-download mr-2"></i> Download CV
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a href="#top" class="logo">jobaer<span>.dev</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div style="display:flex;gap:8px">
+        <button class="icon-btn" id="theme" aria-label="Toggle light / dark theme" title="Toggle theme">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </button>
-
-        <div class="mb-8">
-            <h3 class="text-xl font-semibold mb-4">Skills</h3>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="space-y-2">
-                    <h4 class="font-medium text-white">Technical Skills</h4>
-                    <ul class="space-y-2">
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Odoo ERP Development
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Python (Django, Flask)
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            React.js Frontend
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Next.js Frontend
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            PostgreSQL
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Docker & Linux
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            DevOps
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Katalon Studio
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            JMeter
-                        </li>
-                    </ul>
-                </div>
-                <div class="space-y-2">
-                    <h4 class="font-medium text-white">Professional Skills</h4>
-                    <ul class="space-y-2">
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Time Management
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Communication
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Problem-Solving
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Team Collaboration
-                        </li>
-                        <li class="flex items-center">
-                            <i class="fas fa-check-circle mr-2 text-blue-200"></i>
-                            Flexibility
-                        </li>
-                    </ul>
-                </div>
-            </div>
-        </div>
+        <button class="icon-btn menu-btn" id="menu" aria-label="Open menu" aria-expanded="false">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- Content Area -->
-    <div class="content-area">
-        <div class="resume-header">
-            <h1 class="text-3xl font-bold">Resume</h1>
-            <div class="social-icons">
-                <a href="https://github.com/jobaer123s" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/jobaer-hossain-55935017a/" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://x.com/JubaerH10421869" target="_blank" id="twitter-link">
-                    <i class="fab fa-twitter"></i>
-                </a>
-            </div>
+  <main id="main">
+    <!-- HERO -->
+    <div class="wrap" id="top">
+      <div class="hero">
+        <div>
+          <span class="eyebrow"><i class="dot"></i> Open to interesting problems</span>
+          <h1>Hi, I'm <span class="grad">Jobaer Hossain</span></h1>
+          <p class="role"><b>Senior Software Engineer</b> · <span id="typed"></span><i class="caret" aria-hidden="true"></i></p>
+          <p class="lede">I lead a development team and deliver SaaS, Odoo ERP and AI-powered solutions for clients in the USA, UAE and beyond — from Python backends and React / OWL interfaces to Kubernetes, Terraform and Ansible infrastructure, and zero-drama server migrations.</p>
+          <div class="cta">
+            <a class="btn primary" href="assets/images/resume.pdf" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-4-4m4 4l4-4M4 21h16"/></svg>
+              Download CV
+            </a>
+            <a class="btn" href="#projects">View projects</a>
+            <a class="btn" href="#contact">Get in touch</a>
+          </div>
+          <div class="socials">
+            <a class="icon-btn" href="https://github.com/jobaer123s" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 00-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.7 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 015.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.43-2.7 5.4-5.27 5.69.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0012 .5z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://www.linkedin.com/in/jobaer-hossain-55935017a/" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05a3.74 3.74 0 013.37-1.85c3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 110-4.12 2.06 2.06 0 010 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+            <a class="icon-btn" href="https://x.com/JubaerH10421869" target="_blank" rel="noopener" aria-label="X (Twitter)">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+            </a>
+          </div>
         </div>
 
-        <!-- Experience Section -->
-        <section class="mb-8">
-            <h2 class="section-title text-2xl font-semibold">Experience</h2>
-            <div class="experience-item">
-                <h3 class="font-bold text-lg">Senior Software Engineer (Odoo - Python developer)</h3>
-                <p class="text-gray-600">Nov 2024 - Present | MIR Info Systems (Syncoria)</p>
-                <p class="mt-2">Leading R&D initiatives to enhance Odoo-based business
-                        solutions.Developing custom Odoo modules to meet complex
-                        business requirements.Optimizing Odoo performance and
-                        troubleshooting system issues.Integrating third-party applications
-                        and APIs into the Odoo framework.</p>
-                <p class="mt-2">Working on: Odoo V16, V17, V18.</p>
-            </div>
-            <div class="experience-item">
-                <h3 class="font-bold text-lg">Software Engineer (Odoo - Python developer)</h3>
-                <p class="text-gray-600">Aug 2021 - Oct 2024 | Ogroni Informatix Ltd.</p>
-                <p class="mt-2">Designed and developed custom Odoo modules to streamline
-                        business operations.Implemented automation scripts to improve
-                        ERP workflows.Provided technical support and maintenance for
-                        Odoo-based systems.Conducted database optimization and
-                        performance tuning for PostgreSQL.Integrated payment gateways
-                        and external APIs to enhance system capabilities.</p>
-                <p class="mt-2">Worked on: Odoo V13, V17, V18.</p>
-            </div>
-            <div class="experience-item">
-                <h3 class="font-bold text-lg">Software Engineer (Full Stack - Python + React.js)</h3>
-                <p class="text-gray-600">Nov 2018 - July 2021 | Sheraspace</p>
-                <p class="mt-2">Designed and maintained CRM, Sales, Security Management, and
-                        Career modules.Developed RESTful APIs using Flask for backend
-                        functionality.Built and maintained interactive frontend components
-                        using React.js.Managed project deployments and optimized system
-                        performance.Led security enhancements to protect sensitive user
-                        data.</p>
-            </div>
-        </section>
-        
-        <!-- Education Section -->
-        <section class="mb-8">
-            <h2 class="section-title text-2xl font-semibold">Education</h2>
-            <div class="experience-item">
-                <h3 class="font-bold text-lg">BSc in Software Engineering</h3>
-                <p class="text-gray-600">2014 - 2019 | Daffodil International University</p>
-            </div>
-            <div class="experience-item">
-                <h3 class="font-bold text-lg">Higher Secondary Certificate (Science)</h3>
-                <p class="text-gray-600">2012 - 2014 | Al-Amin Academy, Chandpur</p>
-            </div>
-        </section>
+        <div class="portrait reveal">
+          <img src="assets/images/jh.jpg" alt="Portrait of Jobaer Hossain" width="680" height="850" fetchpriority="high">
+          <div class="badge b1"><strong>8+ yrs</strong><span class="sub">building software</span></div>
+          <div class="badge b2"><strong>Team Lead</strong><span class="sub">delivery &amp; PM</span></div>
+        </div>
+      </div>
 
-        <!-- Certificates Section -->
-        <section>
-            <h2 class="section-title text-2xl font-semibold">Certificates</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-                <div class="bg-gray-100 p-4 rounded-lg">
-                    <h3 class="font-bold">Frontend Development</h3>
-                    <p class="text-sm text-gray-600">Creative IT Institute, 2018</p>
-                </div>
-                <div class="bg-gray-100 p-4 rounded-lg">
-                    <h3 class="font-bold">Backend Development</h3>
-                    <p class="text-sm text-gray-600">Khidmah IT, 2019</p>
-                </div>
-                <div class="bg-gray-100 p-4 rounded-lg">
-                    <h3 class="font-bold">DevOps</h3>
-                    <p class="text-sm text-gray-600">PageCloud, 2023</p>
-                </div>
-            </div>
-        </section>
+      <div class="stats reveal">
+        <div class="stat"><strong>8+</strong><span>Years of experience</span></div>
+        <div class="stat"><strong>Team Lead</strong><span>Leading engineers &amp; delivery</span></div>
+        <div class="stat"><strong>Global</strong><span>Clients in USA, UAE &amp; more</span></div>
+        <div class="stat"><strong>47</strong><span>Public repositories</span></div>
+      </div>
+
+      <div class="ribbon reveal" aria-label="Technologies and markets">
+        <span>Working with clients in</span>
+        <b>🇺🇸 United States</b><b>🇦🇪 United Arab Emirates</b><b>🌍 Other regions</b>
+        <i></i>
+        <span>Stack</span>
+        <b>Odoo</b><b>Python</b><b>Kubernetes</b><b>Terraform</b><b>Ansible</b><b>AI</b>
+      </div>
     </div>
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'936d14d9dc694571',t:'MTc0NTc0MzkyMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+    <!-- ABOUT -->
+    <section id="about"><div class="wrap">
+      <div class="sec-head reveal"><small>01 / about</small><h2>Engineer, team lead and problem-solver</h2></div>
+      <div class="about">
+        <div class="card reveal">
+          <p>I started in 2018 as a full-stack developer (Python + React.js), then went deep on Odoo — custom modules, workflow automation, PostgreSQL tuning, payment gateways and third-party API integrations.</p>
+          <p>Today I'm a senior engineer who also leads a team and manages projects end to end: planning and estimating work, unblocking developers, reviewing code and keeping clients informed. I work on SaaS products and ERP implementations for clients in the USA, the UAE and other regions.</p>
+          <p>On the infrastructure side I run server migrations and automate environments with Kubernetes, Ansible and Terraform. And as an AI specialist I design and ship AI-powered features and automations that fit into real business workflows.</p>
+        </div>
+        <div class="card reveal">
+          <ul class="facts">
+            <li><span>Role</span><b>Senior Engineer · Team Lead / PM</b></li>
+            <li><span>Company</span><b>MIR Info Systems (Syncoria)</b></li>
+            <li><span>Clients</span><b>USA · UAE · Global</b></li>
+            <li><span>Focus</span><b>Odoo · SaaS · DevOps · AI</b></li>
+            <li><span>Location</span><b>Khilkhet, Dhaka, BD</b></li>
+            <li><span>Education</span><b>BSc Software Engineering</b></li>
+          </ul>
+        </div>
+      </div>
+    </div></section>
+
+    <!-- SERVICES -->
+    <section id="services"><div class="wrap">
+      <div class="sec-head reveal"><small>02 / what I do</small><h2>How I can help your team</h2><p>From the first requirement to production infrastructure — one person who understands the whole path.</p></div>
+      <div class="proj-grid">
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">⚙</span></div><h3>Odoo ERP development</h3><p>Custom modules, POS, manufacturing and inventory flows, integrations and upgrades — built to stay clean across versions.</p></article>
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">☁</span></div><h3>SaaS product engineering</h3><p>Backends, APIs and frontends for subscription-based products, with performance and maintainability in mind from day one.</p></article>
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">🚀</span></div><h3>Kubernetes &amp; infrastructure as code</h3><p>Containerised deployments on Kubernetes, with environments provisioned by Terraform and configured by Ansible so they're repeatable.</p></article>
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">🔁</span></div><h3>Server &amp; database migration</h3><p>Planned moves of servers, databases and applications with rollback plans and minimal downtime.</p></article>
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">🤖</span></div><h3>AI solutions &amp; automation</h3><p>Practical AI features and workflow automation — from LLM integrations to assistants that plug into your existing systems.</p></article>
+        <article class="card proj reveal"><div class="proj-top"><span class="ico">👥</span></div><h3>Team leadership &amp; project management</h3><p>Leading developers, running delivery, estimating and planning sprints, and communicating clearly with international clients.</p></article>
+      </div>
+    </div></section>
+
+    <!-- SKILLS -->
+    <section id="skills"><div class="wrap">
+      <div class="sec-head reveal"><small>03 / skills</small><h2>Toolbox</h2><p>What I reach for day to day, grouped by where it sits in the stack.</p></div>
+      <div class="skill-grid">
+        <div class="card reveal"><h3><i>⚙</i> Odoo &amp; ERP</h3>
+          <div class="chips"><span class="chip">Odoo 13–19</span><span class="chip">Custom modules</span><span class="chip">OWL / JS framework</span><span class="chip">QWeb &amp; reports</span><span class="chip">POS</span><span class="chip">Manufacturing</span><span class="chip">Inventory</span><span class="chip">Payment gateways</span><span class="chip">REST integrations</span></div></div>
+        <div class="card reveal"><h3><i>🐍</i> Backend</h3>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Django · DRF</span><span class="chip">Flask</span><span class="chip">FastAPI</span><span class="chip">Celery</span><span class="chip">RabbitMQ</span><span class="chip">Redis</span><span class="chip">WebSockets</span><span class="chip">PostgreSQL</span></div></div>
+        <div class="card reveal"><h3><i>🎨</i> Frontend</h3>
+          <div class="chips"><span class="chip">React.js</span><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">HTML / SCSS</span><span class="chip">Tailwind</span></div></div>
+        <div class="card reveal"><h3><i>🚀</i> Cloud &amp; DevOps</h3>
+          <div class="chips"><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">Docker</span><span class="chip">Linux</span><span class="chip">CI / CD</span><span class="chip">Server migration</span><span class="chip">Infrastructure as code</span><span class="chip">DB tuning</span></div></div>
+        <div class="card reveal"><h3><i>🤖</i> AI &amp; automation</h3>
+          <div class="chips"><span class="chip">AI solutions</span><span class="chip">LLM integration</span><span class="chip">AI agents</span><span class="chip">Prompt engineering</span><span class="chip">Workflow automation</span></div></div>
+        <div class="card reveal"><h3><i>☁</i> SaaS &amp; architecture</h3>
+          <div class="chips"><span class="chip">SaaS products</span><span class="chip">API design</span><span class="chip">System design</span><span class="chip">Scalability</span><span class="chip">Security</span></div></div>
+        <div class="card reveal"><h3><i>👥</i> Leadership &amp; PM</h3>
+          <div class="chips"><span class="chip">Team leadership</span><span class="chip">Project management</span><span class="chip">Sprint planning</span><span class="chip">Estimation</span><span class="chip">Client communication</span><span class="chip">Mentoring</span></div></div>
+        <div class="card reveal"><h3><i>🧪</i> Quality &amp; collaboration</h3>
+          <div class="chips"><span class="chip">Katalon Studio</span><span class="chip">JMeter</span><span class="chip">Odoo unit tests</span><span class="chip">Code review</span><span class="chip">Time management</span><span class="chip">Problem-solving</span><span class="chip">Flexibility</span></div></div>
+      </div>
+    </div></section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience"><div class="wrap">
+      <div class="sec-head reveal"><small>04 / experience</small><h2>Where I've worked</h2></div>
+      <div class="timeline">
+        <article class="card job reveal">
+          <div class="job-top"><h3>Senior Software Engineer · Team Lead / Project Manager</h3><span class="when">Nov 2024 — Present</span></div>
+          <p class="org">MIR Info Systems (Syncoria) · clients in the USA, UAE and other regions</p>
+          <ul>
+            <li>Lead a development team and manage projects end to end — planning, task allocation, code review, delivery and client communication.</li>
+            <li>Lead R&amp;D initiatives and build custom Odoo modules for complex business requirements.</li>
+            <li>Work on SaaS projects and ERP implementations for international clients.</li>
+            <li>Plan and run server migrations; automate infrastructure with Kubernetes, Terraform and Ansible.</li>
+            <li>Design and deliver AI-powered features and automations.</li>
+            <li>Optimize Odoo performance, troubleshoot production issues and integrate third-party applications and APIs.</li>
+          </ul>
+          <div class="chips"><span class="chip">Odoo 16–19</span><span class="chip">SaaS</span><span class="chip">Kubernetes</span><span class="chip">Terraform</span><span class="chip">Ansible</span><span class="chip">AI</span><span class="chip">Team leadership</span></div>
+        </article>
+        <article class="card job reveal">
+          <div class="job-top"><h3>Software Engineer — Odoo / Python</h3><span class="when">Aug 2021 — Oct 2024</span></div>
+          <p class="org">Ogroni Informatix Ltd.</p>
+          <ul>
+            <li>Designed and developed custom Odoo modules that streamlined business operations.</li>
+            <li>Wrote automation scripts to improve ERP workflows.</li>
+            <li>Provided technical support and maintenance for Odoo-based systems.</li>
+            <li>Tuned PostgreSQL databases for performance.</li>
+            <li>Integrated payment gateways and external APIs.</li>
+          </ul>
+          <div class="chips"><span class="chip">Odoo 13</span><span class="chip">Odoo 17</span><span class="chip">Odoo 18</span></div>
+        </article>
+        <article class="card job reveal">
+          <div class="job-top"><h3>Software Engineer — Full Stack (Python + React.js)</h3><span class="when">Nov 2018 — Jul 2021</span></div>
+          <p class="org">Sheraspace</p>
+          <ul>
+            <li>Designed and maintained CRM, Sales, Security Management and Career modules.</li>
+            <li>Developed RESTful APIs with Flask.</li>
+            <li>Built interactive React.js frontend components.</li>
+            <li>Managed deployments, optimized performance and led security enhancements to protect user data.</li>
+          </ul>
+          <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">React.js</span></div>
+        </article>
+      </div>
+    </div></section>
+
+    <!-- PROJECTS -->
+    <section id="projects"><div class="wrap">
+      <div class="sec-head reveal"><small>05 / projects</small><h2>Selected work</h2><p>A few things from my GitHub — Odoo modules, async backends and web apps.</p></div>
+      <div class="filters reveal" role="group" aria-label="Filter projects">
+        <button class="on" data-f="all">All</button>
+        <button data-f="odoo">Odoo</button>
+        <button data-f="python">Python</button>
+        <button data-f="web">Web</button>
+      </div>
+      <div class="proj-grid">
+        <article class="card proj reveal" data-tags="python web">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h8l-1 8 10-12h-8l1-8z"/></svg><span class="chip">Python · React</span></div>
+          <h3>Real-Time Orders</h3>
+          <p>Orders collected in a React 19 + Vite UI, processed asynchronously by Django, Celery, RabbitMQ and Redis, with live status streamed back over Django Channels WebSockets.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/django-react-rabbitMQ" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8l-9-5-9 5v8l9 5 9-5V8z"/><path d="M3 8l9 5 9-5M12 13v8"/></svg><span class="chip">Odoo 18</span></div>
+          <h3>Bulk Manufacturing Orders</h3>
+          <p>Create manufacturing orders for many size variants from a single screen, with a documented architecture and sequence-driven references.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/westeen" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v2"/></svg><span class="chip">Odoo</span></div>
+          <h3>Vendor Consignment Stock</h3>
+          <p>Tracks stock held at vendor locations across Inventory, Purchase and Sales, with an import wizard and a dedicated stock report.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/vendor_consignment_stock" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo web">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg><span class="chip">Odoo 18 · OWL</span></div>
+          <h3>Stage Rail for Form Status</h3>
+          <p>A reusable OWL component that turns a form's status bar into a clean stage rail — JS, QWeb template and SCSS in one drop-in module.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/web_stage_rail" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo web">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z"/><path d="M14 2v6h6"/></svg><span class="chip">Odoo 16 · JS</span></div>
+          <h3>Document Preview</h3>
+          <p>Adds an in-form preview for binary attachments (PDF, text, images) so users can check a file without downloading it.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/custom_file_preview" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo python">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M5.6 5.6a9 9 0 000 12.8M18.4 5.6a9 9 0 010 12.8M8.5 8.5a5 5 0 000 7M15.5 8.5a5 5 0 010 7"/></svg><span class="chip">Odoo · bus</span></div>
+          <h3>Real-Time Order Summary</h3>
+          <p>A real-time order summary API for Odoo with WebSocket notifications pushed to the UI through the bus.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/realtime_order_summary" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="web">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 002 1.6h9.7a2 2 0 002-1.6L23 6H6"/></svg><span class="chip">TypeScript</span></div>
+          <h3>Sawad Mart</h3>
+          <p>A bilingual storefront for Islamic cards, deployed on Vercel.</p>
+          <div class="links"><a href="https://sawad-mart.vercel.app" target="_blank" rel="noopener">Live ↗</a><a href="https://github.com/jobaer123s/sawad-mart" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="python web">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/></svg><span class="chip">FastAPI · Next.js</span></div>
+          <h3>FastAPI + React / Next.js</h3>
+          <p>Full-stack experiments pairing FastAPI services with React and Next.js frontends, plus a FastAPI book API.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/fastapi-react-next" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+        <article class="card proj reveal" data-tags="odoo">
+          <div class="proj-top"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg><span class="chip">Odoo POS</span></div>
+          <h3>POS Customizations</h3>
+          <p>Extends Odoo Point of Sale: kitchen notes across multiple order lines, date filtering, receipt-printer configuration and partner fields.</p>
+          <div class="links"><a href="https://github.com/jobaer123s/hubxpert_project" target="_blank" rel="noopener">Source ↗</a></div>
+        </article>
+      </div>
+      <p class="soft reveal" style="margin-top:26px">More on <a href="https://github.com/jobaer123s?tab=repositories" target="_blank" rel="noopener" style="color:var(--accent);font-weight:600">GitHub ↗</a></p>
+    </div></section>
+
+    <!-- EDUCATION -->
+    <section id="education"><div class="wrap">
+      <div class="sec-head reveal"><small>06 / education</small><h2>Education &amp; certificates</h2></div>
+      <div class="edu-grid">
+        <div class="card reveal"><span class="when">2014 — 2019</span><h3>BSc in Software Engineering</h3><p class="sub">Daffodil International University</p></div>
+        <div class="card reveal"><span class="when">2012 — 2014</span><h3>Higher Secondary Certificate (Science)</h3><p class="sub">Al-Amin Academy, Chandpur</p></div>
+      </div>
+      <div class="cert-grid">
+        <div class="card reveal"><h3>Frontend Development</h3><p class="sub">Creative IT Institute · 2018</p></div>
+        <div class="card reveal"><h3>Backend Development</h3><p class="sub">Khidmah IT · 2019</p></div>
+        <div class="card reveal"><h3>DevOps</h3><p class="sub">PageCloud · 2023</p></div>
+      </div>
+    </div></section>
+
+    <!-- CONTACT -->
+    <section id="contact"><div class="wrap">
+      <div class="contact reveal">
+        <h2>Let's build something <span class="grad">solid</span>.</h2>
+        <p>Have an Odoo project, an integration, or a Python backend that needs a careful pair of hands? I'd love to hear about it.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:jobaer.jhs@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/jobaer-hossain-55935017a/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn" href="https://github.com/jobaer123s" target="_blank" rel="noopener">GitHub</a>
+        </div>
+        <div class="contact-meta"><span>jobaer.jhs@gmail.com</span><span>01624655288</span><span>Khilkhet, Dhaka, Bangladesh</span></div>
+      </div>
+    </div></section>
+  </main>
+
+  <footer><div class="wrap">© <span id="year"></span> Jobaer Hossain · <a href="index-classic.html" style="text-decoration:underline">Classic version</a></div></footer>
+
+  <script src="assets/js/modern.js"></script>
+</body>
 </html>
